@@ -1,0 +1,10 @@
+QT += core gui widgets
+TEMPLATE = app
+TARGET = checks
+CONFIG += console c++14
+CONFIG -= app_bundle
+INCLUDEPATH += ..
+SOURCES += checks.cpp ../library.cpp ../art.cpp ../topicmap.cpp ../reader.cpp
+HEADERS += ../library.h ../art.h ../topicmap.h ../reader.h
+CODECFORSRC = UTF-8
+msvc:QMAKE_CXXFLAGS += /utf-8

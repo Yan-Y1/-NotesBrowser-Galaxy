@@ -1,0 +1,23 @@
+build/
+portable/
+dist/
+*.pro.user*
+
+# Local vault settings and secrets
+_笔记工具/
+ai-config.json
+ai-classify.json
+notes-root.txt
+.env
+.env.*
+*.pem
+*.key
+
+# Generated files and unused local artwork
+qt-*.png
+*.log
+*.dll
+*.exe
+__pycache__/
+icons/*
+!icons/galaxy.ico
